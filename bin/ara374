@@ -1,0 +1,44 @@
+#!/bin/sh
+# Lançador do ARA 374 — Teoria espectral de grafos em J.
+# Acha o jconsole do J (não confundir com o jconsole do Java!)
+# em $J_BIN, ~/j-ara374/j9.7/bin/jconsole (tarball oficial extraído
+# localmente, sem instalar nada no sistema), ~/j9.7/bin/jconsole
+# ou $HOME/j*/bin/jconsole. Sem J, explica como baixar.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$DIR" || exit 1
+if [ -z "${PATH:-}" ]; then
+  PATH="/usr/local/bin:/usr/bin:/bin"
+  export PATH
+fi
+if [ -z "${HOME:-}" ]; then
+  HOME=$(getent passwd "$(id -u)" 2>/dev/null | cut -d: -f6)
+  export HOME
+fi
+J=""
+if [ -n "${J_BIN:-}" ] && [ -x "$J_BIN" ]; then
+  J="$J_BIN"
+elif [ -x "$HOME/j-ara374/j9.7/bin/jconsole" ]; then
+  J="$HOME/j-ara374/j9.7/bin/jconsole"
+elif [ -x "$HOME/j9.7/bin/jconsole" ]; then
+  J="$HOME/j9.7/bin/jconsole"
+else
+  for cand in "$HOME"/j*/bin/jconsole "$HOME"/j*/j*/bin/jconsole \
+              /home/*/j-ara374/j9.7/bin/jconsole \
+              /home/*/j9.7/bin/jconsole; do
+    if [ -x "$cand" ]; then
+      J="$cand"
+      break
+    fi
+  done
+fi
+if [ -z "$J" ]; then
+  echo "Erro: J (jconsole) não encontrado." >&2
+  echo "Baixe o tarball oficial e extraia em ~/j-ara374:" >&2
+  echo "  mkdir -p ~/j-ara374" >&2
+  echo "  curl -L https://www.jsoftware.com/download/j9.7/install/j9.7_linux64.tar.gz | tar xz --no-same-owner -C ~/j-ara374" >&2
+  echo "Ou aponte \$J_BIN para o jconsole do J." >&2
+  exit 1
+fi
+# stdin de /dev/null: se algo der errado no núcleo, o jconsole não
+# pode ficar esperando no prompt interativo.
+exec "$J" "$DIR/src/Main.ijs" "$@" </dev/null
