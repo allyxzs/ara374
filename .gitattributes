@@ -1,0 +1,2 @@
+*.ijs linguist-detectable=true linguist-language=J
+assets/*.svg linguist-detectable=false
