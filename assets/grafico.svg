@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470">
+<rect x="0" y="0" width="820" height="470" fill="#f7f1de"/>
+<text x="410" y="38" font-family="Georgia, serif" font-size="26" fill="#26324a" text-anchor="middle">O espectro como partitura</text>
+<text x="410" y="62" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#6b5d3f" text-anchor="middle">cada autovalor de A vira uma nota; a altura é λ (linhas em λ = 2, 1, 0, -1, -2)</text>
+<text x="96" y="92" font-family="Georgia, serif" font-size="17" fill="#26324a">Petersen — 3, 1^5, -2^4 (assimétrico: não é bipartido)</text>
+<line x1="96" y1="118.0" x2="768" y2="118.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="122.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">2</text>
+<line x1="96" y1="144.0" x2="768" y2="144.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="148.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">1</text>
+<line x1="96" y1="170.0" x2="768" y2="170.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="174.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">0</text>
+<line x1="96" y1="196.0" x2="768" y2="196.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="200.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">-1</text>
+<line x1="96" y1="222.0" x2="768" y2="222.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="226.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">-2</text>
+<line x1="96" y1="118.0" x2="96" y2="222.0" stroke="#6b5d3f" stroke-width="2"/>
+<line x1="762" y1="118.0" x2="762" y2="222.0" stroke="#6b5d3f" stroke-width="1"/>
+<line x1="768" y1="118.0" x2="768" y2="222.0" stroke="#6b5d3f" stroke-width="4"/>
+<line x1="124.0" y1="92.0" x2="156.0" y2="92.0" stroke="#b8a67e" stroke-width="1"/>
+<line x1="130.0" y1="92.0" x2="130.0" y2="132.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="140.0" cy="92.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 140.0 92.0)"/>
+<text x="140.0" y="74.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">3,00</text>
+<line x1="196.0" y1="144.0" x2="196.0" y2="184.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="206.0" cy="144.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 206.0 144.0)"/>
+<text x="206.0" y="126.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,00</text>
+<line x1="262.0" y1="144.0" x2="262.0" y2="184.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="272.0" cy="144.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 272.0 144.0)"/>
+<text x="272.0" y="126.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,00</text>
+<line x1="328.0" y1="144.0" x2="328.0" y2="184.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="338.0" cy="144.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 338.0 144.0)"/>
+<text x="338.0" y="126.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,00</text>
+<line x1="394.0" y1="144.0" x2="394.0" y2="184.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="404.0" cy="144.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 404.0 144.0)"/>
+<text x="404.0" y="126.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,00</text>
+<line x1="460.0" y1="144.0" x2="460.0" y2="184.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="470.0" cy="144.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 470.0 144.0)"/>
+<text x="470.0" y="126.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,00</text>
+<line x1="546.0" y1="222.0" x2="546.0" y2="182.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="536.0" cy="222.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 536.0 222.0)"/>
+<text x="536.0" y="248.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-2,00</text>
+<line x1="612.0" y1="222.0" x2="612.0" y2="182.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="602.0" cy="222.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 602.0 222.0)"/>
+<text x="602.0" y="248.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-2,00</text>
+<line x1="678.0" y1="222.0" x2="678.0" y2="182.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="668.0" cy="222.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 668.0 222.0)"/>
+<text x="668.0" y="248.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-2,00</text>
+<line x1="744.0" y1="222.0" x2="744.0" y2="182.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="734.0" cy="222.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 734.0 222.0)"/>
+<text x="734.0" y="248.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-2,00</text>
+<text x="96" y="272" font-family="Georgia, serif" font-size="17" fill="#26324a">C10 — espectro simétrico em torno de zero (bipartido)</text>
+<line x1="96" y1="298.0" x2="768" y2="298.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="302.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">2</text>
+<line x1="96" y1="324.0" x2="768" y2="324.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="328.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">1</text>
+<line x1="96" y1="350.0" x2="768" y2="350.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="354.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">0</text>
+<line x1="96" y1="376.0" x2="768" y2="376.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="380.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">-1</text>
+<line x1="96" y1="402.0" x2="768" y2="402.0" stroke="#b8a67e" stroke-width="1"/>
+<text x="88" y="406.0" font-family="Georgia, serif" font-size="13" fill="#6b5d3f" text-anchor="end">-2</text>
+<line x1="96" y1="298.0" x2="96" y2="402.0" stroke="#6b5d3f" stroke-width="2"/>
+<line x1="762" y1="298.0" x2="762" y2="402.0" stroke="#6b5d3f" stroke-width="1"/>
+<line x1="768" y1="298.0" x2="768" y2="402.0" stroke="#6b5d3f" stroke-width="4"/>
+<line x1="130.0" y1="298.0" x2="130.0" y2="338.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="140.0" cy="298.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 140.0 298.0)"/>
+<text x="140.0" y="280.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">2,00</text>
+<line x1="196.0" y1="307.9" x2="196.0" y2="347.9" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="206.0" cy="307.9" rx="11" ry="8" fill="#26324a" transform="rotate(-20 206.0 307.9)"/>
+<text x="206.0" y="289.9" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,62</text>
+<line x1="262.0" y1="307.9" x2="262.0" y2="347.9" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="272.0" cy="307.9" rx="11" ry="8" fill="#26324a" transform="rotate(-20 272.0 307.9)"/>
+<text x="272.0" y="289.9" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">1,62</text>
+<line x1="328.0" y1="333.9" x2="328.0" y2="373.9" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="338.0" cy="333.9" rx="11" ry="8" fill="#26324a" transform="rotate(-20 338.0 333.9)"/>
+<text x="338.0" y="315.9" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">0,62</text>
+<line x1="394.0" y1="333.9" x2="394.0" y2="373.9" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="404.0" cy="333.9" rx="11" ry="8" fill="#26324a" transform="rotate(-20 404.0 333.9)"/>
+<text x="404.0" y="315.9" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">0,62</text>
+<line x1="480.0" y1="366.1" x2="480.0" y2="326.1" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="470.0" cy="366.1" rx="11" ry="8" fill="#26324a" transform="rotate(-20 470.0 366.1)"/>
+<text x="470.0" y="392.1" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-0,62</text>
+<line x1="546.0" y1="366.1" x2="546.0" y2="326.1" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="536.0" cy="366.1" rx="11" ry="8" fill="#26324a" transform="rotate(-20 536.0 366.1)"/>
+<text x="536.0" y="392.1" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-0,62</text>
+<line x1="612.0" y1="392.1" x2="612.0" y2="352.1" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="602.0" cy="392.1" rx="11" ry="8" fill="#26324a" transform="rotate(-20 602.0 392.1)"/>
+<text x="602.0" y="418.1" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-1,62</text>
+<line x1="678.0" y1="392.1" x2="678.0" y2="352.1" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="668.0" cy="392.1" rx="11" ry="8" fill="#26324a" transform="rotate(-20 668.0 392.1)"/>
+<text x="668.0" y="418.1" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-1,62</text>
+<line x1="744.0" y1="402.0" x2="744.0" y2="362.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="734.0" cy="402.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 734.0 402.0)"/>
+<text x="734.0" y="428.0" font-family="Georgia, serif" font-size="13" fill="#26324a" text-anchor="middle">-2,00</text>
+<text x="410" y="448" font-family="Georgia, serif" font-size="14" fill="#6b5d3f" text-anchor="middle">ARA 374 · autovalores calculados pelo método de Jacobi em J</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240">
+<rect x="0" y="0" width="820" height="240" fill="#f7f1de"/>
+<line x1="28" y1="72.0" x2="792" y2="72.0" stroke="#c9b98d" stroke-width="1"/>
+<line x1="28" y1="96.0" x2="792" y2="96.0" stroke="#c9b98d" stroke-width="1"/>
+<line x1="28" y1="120.0" x2="792" y2="120.0" stroke="#c9b98d" stroke-width="1"/>
+<line x1="28" y1="144.0" x2="792" y2="144.0" stroke="#c9b98d" stroke-width="1"/>
+<line x1="28" y1="168.0" x2="792" y2="168.0" stroke="#c9b98d" stroke-width="1"/>
+<line x1="28" y1="72" x2="28" y2="168" stroke="#6b5d3f" stroke-width="2"/>
+<line x1="786" y1="72" x2="786" y2="168" stroke="#6b5d3f" stroke-width="1"/>
+<line x1="792" y1="72" x2="792" y2="168" stroke="#6b5d3f" stroke-width="4"/>
+<path d="M74 196 C52 168 58 150 74 138 C94 123 96 104 82 92 C66 78 52 92 60 108 C66 120 82 118 84 104 L84 52 C84 40 96 38 96 50" fill="none" stroke="#26324a" stroke-width="3" stroke-linecap="round"/>
+<line x1="84" y1="44" x2="84" y2="200" stroke="#26324a" stroke-width="2"/>
+<line x1="205.0" y1="42.0" x2="279.2" y2="95.9" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="279.2" y1="95.9" x2="250.8" y2="183.1" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="250.8" y1="183.1" x2="159.2" y2="183.1" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="159.2" y1="183.1" x2="130.8" y2="95.9" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="130.8" y1="95.9" x2="205.0" y2="42.0" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="205.0" y1="42.0" x2="225.0" y2="92.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="279.2" y1="95.9" x2="237.3" y2="130.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="250.8" y1="183.1" x2="205.0" y2="154.0" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="159.2" y1="183.1" x2="172.7" y2="130.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="130.8" y1="95.9" x2="185.0" y2="92.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="225.0" y1="92.5" x2="205.0" y2="154.0" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="205.0" y1="154.0" x2="185.0" y2="92.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="185.0" y1="92.5" x2="237.3" y2="130.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="237.3" y1="130.5" x2="172.7" y2="130.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="172.7" y1="130.5" x2="225.0" y2="92.5" stroke="#8a7a52" stroke-width="1.5"/>
+<line x1="215.0" y1="42.0" x2="215.0" y2="8.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="205.0" cy="42.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 205.0 42.0)"/>
+<line x1="289.2" y1="95.9" x2="289.2" y2="61.9" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="279.2" cy="95.9" rx="11" ry="8" fill="#26324a" transform="rotate(-20 279.2 95.9)"/>
+<line x1="260.8" y1="183.1" x2="260.8" y2="149.1" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="250.8" cy="183.1" rx="11" ry="8" fill="#26324a" transform="rotate(-20 250.8 183.1)"/>
+<line x1="169.2" y1="183.1" x2="169.2" y2="149.1" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="159.2" cy="183.1" rx="11" ry="8" fill="#26324a" transform="rotate(-20 159.2 183.1)"/>
+<line x1="140.8" y1="95.9" x2="140.8" y2="61.9" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="130.8" cy="95.9" rx="11" ry="8" fill="#26324a" transform="rotate(-20 130.8 95.9)"/>
+<line x1="235.0" y1="92.5" x2="235.0" y2="58.5" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="225.0" cy="92.5" rx="11" ry="8" fill="#26324a" transform="rotate(-20 225.0 92.5)"/>
+<line x1="247.3" y1="130.5" x2="247.3" y2="96.5" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="237.3" cy="130.5" rx="11" ry="8" fill="#26324a" transform="rotate(-20 237.3 130.5)"/>
+<line x1="215.0" y1="154.0" x2="215.0" y2="120.0" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="205.0" cy="154.0" rx="11" ry="8" fill="#26324a" transform="rotate(-20 205.0 154.0)"/>
+<line x1="182.7" y1="130.5" x2="182.7" y2="96.5" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="172.7" cy="130.5" rx="11" ry="8" fill="#26324a" transform="rotate(-20 172.7 130.5)"/>
+<line x1="195.0" y1="92.5" x2="195.0" y2="58.5" stroke="#26324a" stroke-width="2"/>
+<ellipse cx="185.0" cy="92.5" rx="11" ry="8" fill="#26324a" transform="rotate(-20 185.0 92.5)"/>
+<text x="330" y="108" font-family="Georgia, serif" font-size="46" fill="#26324a">ARA 374</text>
+<text x="332" y="140" font-family="Georgia, serif" font-size="21" fill="#26324a">Teoria espectral de grafos em J</text>
+<text x="332" y="170" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#6b5d3f">O grafo, ouvido</text>
+</svg>
