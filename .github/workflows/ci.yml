@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar J (tarball oficial jsoftware)
+        run: |
+          mkdir -p ~/j-ara374
+          curl -L https://www.jsoftware.com/download/j9.7/install/j9.7_linux64.tar.gz | tar xz --no-same-owner -C ~/j-ara374
+          ~/j-ara374/j9.7/bin/jconsole -js "echo 'J ok'" "exit 0"
+      - name: Testes
+        run: |
+          chmod +x bin/ara374
+          make test
+      - name: Versão e demo
+        run: |
+          ./bin/ara374 --version
+          ./bin/ara374 demo
+      - name: grafico.svg e logo.svg determinísticos
+        run: |
+          make grafico
+          make logo
+          git diff --exit-code assets/grafico.svg assets/logo.svg
